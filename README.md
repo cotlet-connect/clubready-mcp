@@ -130,6 +130,144 @@ python3 clubready_agent.py tools     # list Cotlet.dev tools
 python3 clubready_agent.py serve     # start the stdio MCP server (same as no argument)
 ```
 
+## What you can ask your AI to do in ClubReady
+
+These are real jobs ClubReady users asked about. Cotlet lets ChatGPT, Claude or any MCP client do them in your own signed-in ClubReady account.
+
+### Leads and prospects
+
+#### How do I send Facebook lead ads into ClubReady automatically, without copying leads by hand?
+
+Partly. ClubReady's help centre describes Facebook lead ads through Zapier, and its Add Lead API adds or updates prospects once you turn it on. With Cotlet, your agent reads new leads from Facebook and adds each as a prospect in ClubReady. Nothing is added until you say yes.
+
+Ask your agent: "Read this week's new Facebook lead ads and add each person to ClubReady as a prospect with their source and a note."
+
+As an API endpoint: Yes. Save the prospect step as an endpoint in Cotlet and call it from n8n, Make or Zapier whenever a new Facebook lead arrives.
+
+#### How do I connect ClubReady to GoHighLevel so new leads and member status (active, frozen, past due) sync both ways?
+
+Partly. ClubReady's Add Lead API only adds or updates prospects. With Cotlet, your agent reads new prospects and member status in ClubReady and updates GoHighLevel, and adds GoHighLevel leads back as prospects, both signed in in your Cloud Browser. It runs on request or on a schedule, so it is not a live sync. Nothing changes until you say yes.
+
+Ask your agent: "Add this week's new ClubReady prospects to GoHighLevel and update each contact's status to active, frozen or past due."
+
+As an API endpoint: Yes. Save each direction as an endpoint in Cotlet and call it from n8n or Make: new prospects out of ClubReady, new GoHighLevel leads into ClubReady.
+
+#### How do I connect ClubReady to HubSpot so new prospects and deals update on their own?
+
+Partly. ClubReady has no HubSpot app that we found, and its Add Lead API only adds or updates prospects. With Cotlet, your agent reads new prospects in ClubReady and creates or updates the contacts and deals in HubSpot, both signed in in your Cloud Browser. Nothing is created until you say yes.
+
+Ask your agent: "Take yesterday's new ClubReady prospects and create or update a HubSpot contact and deal for each, with their source."
+
+As an API endpoint: Yes. Save the prospect read as an endpoint in Cotlet and call it every morning from n8n, Make or Zapier to update HubSpot.
+
+#### Can ChatGPT write and send follow-up texts to ClubReady leads who did not book a trial?
+
+Yes. With Cotlet, ChatGPT or Claude lists the prospects in your ClubReady account who have not booked a trial, drafts a short text for each and skips anyone who already booked. Cotlet does not send texts itself. Nothing is sent until you say yes.
+
+Ask your agent: "List yesterday's new ClubReady prospects who have not booked a trial and draft a short text for each. Send nothing yet."
+
+As an API endpoint: Yes. Save the prospect list as an endpoint in Cotlet and call it each morning from n8n, Make or Zapier to send the texts through your own phone line.
+
+### Members and retention
+
+#### Can ChatGPT or Claude read my ClubReady reports and tell me which members are about to cancel?
+
+Partly. ClubReady has a Member Attrition report. With Cotlet, your agent reads it and the attendance of each member in your signed-in account and lists those who stopped coming or are on a freeze. It shows who looks at risk, not who will cancel.
+
+Ask your agent: "From the ClubReady attrition report and check-ins, list members who have not visited in 14 days and sort them by membership type."
+
+As an API endpoint: Yes. Save the list as an endpoint in Cotlet and call it every Monday from n8n, Make or Zapier to send it to your front desk.
+
+#### Can AI tell me when a member reaches their 100th class in ClubReady?
+
+Yes. With Cotlet, your agent reads attendance in your signed-in ClubReady account, finds members close to a class count such as 50 or 100 and lists them for the front desk, so nobody misses a milestone.
+
+Ask your agent: "Which ClubReady members reach their 50th or 100th class in the next 7 days? Give me the list for the front desk."
+
+As an API endpoint: Yes. Save the milestone list as an endpoint in Cotlet and call it every Monday from n8n, Make or Zapier to post it in Slack.
+
+#### Can an AI agent build my weekly past-due list in ClubReady and text those members?
+
+Partly. ClubReady's Manage Past Dues screen lists the members who owe. With Cotlet, your agent reads it, adds days overdue and drafts a reminder for each member. Cotlet does not send texts itself and does not take payments. Nothing is sent until you say yes.
+
+Ask your agent: "Build this week's ClubReady past-due list with amount and days overdue, and draft a reminder text for each member."
+
+As an API endpoint: Yes. Save the past-due list as an endpoint in Cotlet and call it every Monday from n8n, Make or Zapier to send the texts through your own phone line.
+
+### Reports and exports
+
+#### How do I export my full member list from ClubReady to Excel?
+
+Yes. ClubReady reports such as Members by Package export to CSV, PDF or Excel for staff with report permission. With Cotlet, your agent opens the report in your signed-in account, downloads the file and tidies the columns for you.
+
+Ask your agent: "Export my ClubReady Members by Package report to Excel and give me one sheet with name, email, phone and membership type."
+
+As an API endpoint: Yes. Save the export as an endpoint in Cotlet and call it every month from n8n, Make or a script to get a fresh member file.
+
+#### How do I run the ClubReady check-in export every week without opening the report each time?
+
+Yes. ClubReady has a Check-In Export report. With Cotlet, your agent opens it in your signed-in account for the dates you name, downloads the file and returns the check-ins by member, time and location.
+
+Ask your agent: "Run the ClubReady Check-In Export for last week and give me the file with member, time and location of each check-in."
+
+As an API endpoint: Yes. Save the run as an endpoint in Cotlet and call it every Monday from n8n, Make or Zapier so the file arrives without opening the report.
+
+#### How do I get ClubReady data into Google Sheets automatically every day?
+
+Partly. ClubReady reports export to CSV, PDF or Excel, but no ClubReady app was found on Zapier, Make or n8n. With Cotlet, your agent reads a report in your signed-in account and fills your Google Sheet. Looker Studio or Power BI can then read that sheet. Nothing is added until you say yes.
+
+Ask your agent: "Read yesterday's ClubReady attendance report and add one row per class to my Google Sheet with date, class and number of members."
+
+As an API endpoint: Yes. Save the report read as an endpoint in Cotlet and call it every morning from n8n, Make or Zapier to update the Google Sheet.
+
+#### How do I export all my data from ClubReady before I cancel the site?
+
+Partly. ClubReady has a Site Cancellation Data Exit File request, and Cotlet does not replace that file. With Cotlet, your agent downloads the reports your own login can export, such as members, agreements, check-ins and sales, and saves each as a file you keep.
+
+Ask your agent: "Download every ClubReady report my login can export, members, agreements, check-ins and sales, and save each as a separate file."
+
+### Payroll and money
+
+#### How do I run the ClubReady commission and payroll report every pay period automatically?
+
+Yes. ClubReady has a Commission and Payroll report and a Time Clock Payroll report. With Cotlet, your agent opens them in your signed-in account for the pay period, downloads the files and lists hours and commission per person.
+
+Ask your agent: "Run the ClubReady Commission and Payroll report for the last pay period and list hours and commission for each staff member."
+
+As an API endpoint: Yes. Save the report run as an endpoint in Cotlet and call it every pay period from n8n, Make or Zapier to get the figures as JSON.
+
+#### How do I match the ClubReady remit report to my bank deposits without doing it by hand?
+
+Partly. With Cotlet, your agent reads the ClubReady remit report in your signed-in account and your bank's deposit list, signed in in the same Cloud Browser, and lists which deposits match and which differ. It does not move money or book anything.
+
+Ask your agent: "Compare last month's ClubReady remit report with my bank deposits and list every deposit that does not match, with the amounts."
+
+As an API endpoint: Yes. Save the comparison as an endpoint in Cotlet and call it monthly from n8n, Make or a script to get the differences.
+
+#### How do I connect ClubReady to QuickBooks Online? ClubReady says it does not integrate with QuickBooks.
+
+Partly. ClubReady's help centre lists best practices for accounting but no QuickBooks connection. With Cotlet, your agent reads the sales and remit reports in your signed-in ClubReady account and enters the totals in QuickBooks Online, signed in in the same Cloud Browser. Nothing is entered until you say yes.
+
+Ask your agent: "Take last week's ClubReady sales totals and enter them as a summary entry in QuickBooks Online. Show me the figures before you enter anything."
+
+As an API endpoint: Yes. Save the sales read as an endpoint in Cotlet and call it weekly from n8n, Make or Zapier to prepare the QuickBooks entry.
+
+### Imports and front desk
+
+#### How do I bulk upload session credits or new members into ClubReady from a spreadsheet?
+
+Partly. ClubReady's help centre describes bulk uploads of session credits and lead types. With Cotlet, your agent can also add credits or members one by one in ClubReady from your spreadsheet. Agreements and billing stay in your hands. Nothing is created until you say yes.
+
+Ask your agent: "Take the members in this spreadsheet and add their session credits in ClubReady. Show me the first five before you start."
+
+#### Can an AI agent answer my studio phone and book trial classes in ClubReady?
+
+Not on its own. Cotlet does not answer phones. A voice or chat agent you set up can ask a Cotlet endpoint for free session times in ClubReady before it offers one. Booking in ClubReady waits until you say yes.
+
+Ask your agent: "List the free trial class times in ClubReady for this week so a front desk agent can offer them."
+
+As an API endpoint: Yes. Save the free-times check as an endpoint in Cotlet and let your voice or chat agent call it before it offers a time.
+
 ## Questions from ClubReady owners
 
 **Is there a ChatGPT integration for ClubReady?**
