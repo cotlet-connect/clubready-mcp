@@ -138,7 +138,7 @@ These are real jobs ClubReady users asked about. Cotlet lets ChatGPT, Claude or 
 
 #### How do I send Facebook lead ads into ClubReady automatically, without copying leads by hand?
 
-Partly. ClubReady's help centre describes Facebook lead ads through Zapier, and its Add Lead API adds or updates prospects once you turn it on. With Cotlet, your agent reads new leads from Facebook and adds each as a prospect in ClubReady. Nothing is added until you say yes.
+Yes. ClubReady's help centre describes Facebook lead ads through a connector, plus an Add Lead API. With Cotlet, an automation checks Facebook for new leads every 15 minutes and adds each as a prospect in ClubReady. Nothing is added until you say yes to the rule once. After that it runs on its own.
 
 Ask your agent: "Read this week's new Facebook lead ads and add each person to ClubReady as a prospect with their source and a note."
 
@@ -146,7 +146,7 @@ As an API endpoint: Yes. Save the prospect step as an endpoint in Cotlet and cal
 
 #### How do I connect ClubReady to GoHighLevel so new leads and member status (active, frozen, past due) sync both ways?
 
-Partly. ClubReady's Add Lead API only adds or updates prospects. With Cotlet, your agent reads new prospects and member status in ClubReady and updates GoHighLevel, and adds GoHighLevel leads back as prospects, both signed in in your Cloud Browser. It runs on request or on a schedule, so it is not a live sync. Nothing changes until you say yes.
+Yes. ClubReady's Add Lead API only adds or updates prospects. With Cotlet, an automation in the cloud checks ClubReady every 15 minutes, updates GoHighLevel with new prospects and member status, and adds new GoHighLevel leads back as prospects. Nothing is changed until you say yes to the rule once. After that it runs on its own.
 
 Ask your agent: "Add this week's new ClubReady prospects to GoHighLevel and update each contact's status to active, frozen or past due."
 
@@ -154,7 +154,7 @@ As an API endpoint: Yes. Save each direction as an endpoint in Cotlet and call i
 
 #### How do I connect ClubReady to HubSpot so new prospects and deals update on their own?
 
-Partly. ClubReady has no HubSpot app that we found, and its Add Lead API only adds or updates prospects. With Cotlet, your agent reads new prospects in ClubReady and creates or updates the contacts and deals in HubSpot, both signed in in your Cloud Browser. Nothing is created until you say yes.
+Yes. ClubReady has no HubSpot app that we found, and its Add Lead API only adds or updates prospects. With Cotlet, an automation checks ClubReady for new prospects every 15 minutes and creates or updates the contacts and deals in HubSpot. Nothing is created until you say yes to the rule once. After that it runs on its own.
 
 Ask your agent: "Take yesterday's new ClubReady prospects and create or update a HubSpot contact and deal for each, with their source."
 
@@ -188,7 +188,7 @@ As an API endpoint: Yes. Save the milestone list as an endpoint in Cotlet and ca
 
 #### Can an AI agent build my weekly past-due list in ClubReady and text those members?
 
-Partly. ClubReady's Manage Past Dues screen lists the members who owe. With Cotlet, your agent reads it, adds days overdue and drafts a reminder for each member. Cotlet does not send texts itself and does not take payments. Nothing is sent until you say yes.
+Partly. ClubReady's Manage Past Dues screen lists the members who owe. With Cotlet, an automation reads it every week, adds days overdue and drafts a reminder for each member. Cotlet does not send the texts itself and does not take payments. Nothing is saved until you say yes to the rule once.
 
 Ask your agent: "Build this week's ClubReady past-due list with amount and days overdue, and draft a reminder text for each member."
 
@@ -214,7 +214,7 @@ As an API endpoint: Yes. Save the run as an endpoint in Cotlet and call it every
 
 #### How do I get ClubReady data into Google Sheets automatically every day?
 
-Partly. ClubReady reports export to CSV, PDF or Excel, but no ClubReady app was found on Zapier, Make or n8n. With Cotlet, your agent reads a report in your signed-in account and fills your Google Sheet. Looker Studio or Power BI can then read that sheet. Nothing is added until you say yes.
+Yes. ClubReady reports export to CSV, PDF or Excel, with no ready app that we found. With Cotlet, an automation reads a report in your signed-in account every day and fills your Google Sheet, which Looker Studio or Power BI can read. Nothing is added until you say yes to the rule once. After that it runs on its own.
 
 Ask your agent: "Read yesterday's ClubReady attendance report and add one row per class to my Google Sheet with date, class and number of members."
 
@@ -246,7 +246,7 @@ As an API endpoint: Yes. Save the comparison as an endpoint in Cotlet and call i
 
 #### How do I connect ClubReady to QuickBooks Online? ClubReady says it does not integrate with QuickBooks.
 
-Partly. ClubReady's help centre lists best practices for accounting but no QuickBooks connection. With Cotlet, your agent reads the sales and remit reports in your signed-in ClubReady account and enters the totals in QuickBooks Online, signed in in the same Cloud Browser. Nothing is entered until you say yes.
+Yes. ClubReady's help centre lists accounting best practices but no QuickBooks connection. With Cotlet, an automation reads the sales and remit reports in ClubReady every day and enters the totals in QuickBooks Online, signed in in the same Cloud Browser. Nothing is entered until you say yes to the rule once. After that it runs on its own.
 
 Ask your agent: "Take last week's ClubReady sales totals and enter them as a summary entry in QuickBooks Online. Show me the figures before you enter anything."
 
@@ -256,7 +256,7 @@ As an API endpoint: Yes. Save the sales read as an endpoint in Cotlet and call i
 
 #### How do I bulk upload session credits or new members into ClubReady from a spreadsheet?
 
-Partly. ClubReady's help centre describes bulk uploads of session credits and lead types. With Cotlet, your agent can also add credits or members one by one in ClubReady from your spreadsheet. Agreements and billing stay in your hands. Nothing is created until you say yes.
+Partly. ClubReady's help centre describes bulk uploads of session credits and lead types. With Cotlet, your agent also adds credits or members one by one in ClubReady from your spreadsheet. Agreements and billing stay in your hands, Cotlet does not set them. Nothing is created until you say yes. Then it adds the whole list itself.
 
 Ask your agent: "Take the members in this spreadsheet and add their session credits in ClubReady. Show me the first five before you start."
 
