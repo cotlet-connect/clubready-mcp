@@ -172,7 +172,7 @@ As an API endpoint: Yes. Save the prospect list as an endpoint in Cotlet and cal
 
 #### Can ChatGPT or Claude read my ClubReady reports and tell me which members are about to cancel?
 
-Partly. ClubReady has a Member Attrition report. With Cotlet, your agent reads it and the attendance of each member in your signed-in account and lists those who stopped coming or are on a freeze. It shows who looks at risk, not who will cancel.
+Yes. ClubReady has a Member Attrition report. With Cotlet, your agent reads it and the attendance of each member in your signed-in account and lists those who stopped coming or are on a freeze. An automation can refresh the list every week in the cloud. It shows who looks at risk, not who will cancel.
 
 Ask your agent: "From the ClubReady attrition report and check-ins, list members who have not visited in 14 days and sort them by membership type."
 
@@ -222,7 +222,7 @@ As an API endpoint: Yes. Save the report read as an endpoint in Cotlet and call 
 
 #### How do I export all my data from ClubReady before I cancel the site?
 
-Partly. ClubReady has a Site Cancellation Data Exit File request, and Cotlet does not replace that file. With Cotlet, your agent downloads the reports your own login can export, such as members, agreements, check-ins and sales, and saves each as a file you keep.
+Partly. ClubReady has a Site Cancellation Data Exit File request, and Cotlet cannot produce or replace that file, because it comes only from ClubReady. With Cotlet, your agent downloads the reports your own login can export, such as members, agreements, check-ins and sales, and saves each as a file you keep.
 
 Ask your agent: "Download every ClubReady report my login can export, members, agreements, check-ins and sales, and save each as a separate file."
 
@@ -238,7 +238,7 @@ As an API endpoint: Yes. Save the report run as an endpoint in Cotlet and call i
 
 #### How do I match the ClubReady remit report to my bank deposits without doing it by hand?
 
-Partly. With Cotlet, your agent reads the ClubReady remit report in your signed-in account and your bank's deposit list, signed in in the same Cloud Browser, and lists which deposits match and which differ. It does not move money or book anything.
+Yes. With Cotlet, your agent reads the ClubReady remit report in your signed-in account and your bank's deposit list, signed in in the same Cloud Browser, and lists which deposits match and which differ. An automation can run it every week in the cloud. It does not move money or book anything.
 
 Ask your agent: "Compare last month's ClubReady remit report with my bank deposits and list every deposit that does not match, with the amounts."
 
